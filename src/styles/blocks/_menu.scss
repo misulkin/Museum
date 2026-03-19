@@ -1,0 +1,26 @@
+.menu {
+  background-color: #1A5A4C;
+  color: #FFFFFF;
+  font-family: IBM Plex Sans;
+  padding: 0 20px;
+}
+
+.menu__top {
+  display: flex;
+  flex-direction: row;
+  border-bottom: #FFFFFF80 1px solid;
+  margin-top: 27px;
+}
+
+.menu__dayoff {
+  font-family: IBM Plex Sans;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
+
+  &--bold {
+    font-weight: 600;
+    display: inline-block;
+  }
+}

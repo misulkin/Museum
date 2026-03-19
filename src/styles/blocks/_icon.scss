@@ -1,0 +1,15 @@
+.icon {
+  display: block;
+  justify-self: start;
+  width: 24px;
+  height: 24px;
+  background-size: cover;
+}
+
+.icon-burger {
+  background-image: url(/src/images/icons/burger-menu.png);
+}
+
+.icon-close {
+  background-image: url(/src/images/icons/close-menu.png);
+}
