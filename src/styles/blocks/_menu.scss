@@ -1,19 +1,39 @@
 .menu {
   background-color: #1A5A4C;
-  color: #FFFFFF;
-  font-family: IBM Plex Sans;
+  color: #FFF;
+  font-family: 'IBM Plex Sans', sans-serif;
   padding: 0 20px;
+  padding-bottom: 24px;
 }
 
 .menu__top {
   display: flex;
   flex-direction: row;
   border-bottom: #FFFFFF80 1px solid;
+  padding-bottom: 24px;
   margin-top: 27px;
 }
 
+.menu__navbar{
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  padding-left: 10px;
+
+  &-pack{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+.menu__item {
+  display: block;
+  width: 100px;
+}
+
 .menu__dayoff {
-  font-family: IBM Plex Sans;
+  font-family: 'IBM Plex Sans', sans-serif;
   font-weight: 400;
   font-size: 14px;
   line-height: 150%;
@@ -23,4 +43,35 @@
     font-weight: 600;
     display: inline-block;
   }
+}
+
+.menu__schedule {
+  margin-top: 24px;
+}
+
+.menu__h4 {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 141%;
+  letter-spacing: 0%;
+}
+
+.menu__workdayslist {
+  margin: 20px 0 16px;
+}
+
+.menu__day-name {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
+}
+
+.menu__dayofwork {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
 }

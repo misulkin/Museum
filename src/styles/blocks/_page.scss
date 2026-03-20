@@ -6,11 +6,12 @@
   opacity: 0;
   pointer-events: none;
 }
+
 .page__menu:target {
   opacity: 1;
   pointer-events: all;
 }
 
-.page__body:has(#menu:target) {
+.page__body:has([id="menu"]:target) {
   overflow: hidden;
 }
